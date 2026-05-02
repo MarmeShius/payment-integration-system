@@ -1,0 +1,11 @@
+# Normalize line endings for all text files and force LF in the working tree
+* text=auto eol=lf
+
+# Explicitly mark common binary formats
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
